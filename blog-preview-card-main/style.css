@@ -1,0 +1,93 @@
+:root{
+  --Yellow: hsl(47, 88%, 63%);
+ --White: hsl(0, 0%, 100%);
+ --Gray500: hsl(0, 0%, 42%);
+ --Gray950: hsl(0, 0%, 7%);
+}
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "figtree";
+}
+body{
+ background-color: var(--Yellow);
+ height: 100vh;
+ width: 100vw;
+ 
+}
+.box{
+  max-width: 370px;
+  background-color: var(--White);
+  border-radius: 15px;
+  box-shadow: 10px 10px 2px black;
+  transform: translate( -50% ,-50%);
+  top: 50%;
+  left: 50%;
+  position: absolute;
+  padding: 17px;
+  border: 1px solid black;
+}
+.main-image{
+  display: flex;
+  justify-content: center;
+}
+.hero-image{
+  background-color: var(--Yellow);
+  border-radius: 17px;
+}
+.title{
+  font-weight: 800;
+  background-color: var(--Yellow);
+  font-size: 16px;
+  display: inline-block;
+  padding:5px 10px ;
+  border-radius: 5px;
+  margin:  20px  0;
+  transition: color ,bacgroung-color 2s cubic-bezier(0.42, 0, 0.82, 0.71)
+}
+.title:hover{
+  background-color: black;
+  color: var(--Yellow);
+}
+.publish{
+  margin: 0 0 20px 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--Gray950);
+}
+.language{
+  margin: 20px 0;
+  font-weight: 800;
+  transition: color 2s ease;
+}
+.language:hover{
+ color: rgb(255, 238, 0);
+}
+.description{
+  font-weight: 500;
+  color: var(--Gray500);
+}
+.dev-pfp{
+  display: flex;
+  align-items: center;
+  margin: 20px 0;
+}
+.pfp{
+ height: 30px;
+ width: 30px;
+}
+.dev-name{
+  margin-left: 15px;
+  font-size: 15px;
+  font-weight: 800;
+}
+.creatorname{
+  position: relative;
+    top: 97%;
+}
+@media  sceen and( max-width: 470px) {
+.container{
+  width: 320px;
+}
+}
